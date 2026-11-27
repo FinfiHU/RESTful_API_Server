@@ -1,0 +1,192 @@
+[19:38:10][PluginLoader][WARNING] Plugins directory not found.
+[19:38:10][ProcessManager][WARNING] Failed to read PIDs: pid-list.txt (Systém nemůže nalézt uvedený soubor)
+[19:38:10][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/restful-api-server-config/-/raw/main/test-config-6.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[19:38:10][NATTCore][INFO] Working directory path: D:\AP5VS\restful-api-server-main
+[19:38:10][NATTCore][INFO] Start loading of the configuration file ...
+[19:38:11][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/restful-api-server-config/-/raw/main/test-config-6.yaml?ref_type=heads)
+[19:38:11][NATTCore][INFO] Configuration loading done
+[19:38:11][NATTCore][INFO] Start building test structure according to the configuration ...
+[19:38:11][NATTCore][INFO] Test structure ...
+[19:38:11][NATTCore][INFO] Test structure building done
+[19:38:11][NATTCore][INFO] Start test executing ...
+[19:38:12][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[19:38:12][NATTCore][INFO] Starts execution on the root keyword  ...
+[19:38:12][MessageBuffer][INFO] Message buffer created for module with name: default
+[19:38:12][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar build/libs/RESTAPIServer-0.0.1-SNAPSHOT.jar
+[19:38:12][ProcessManager][INFO] New PID (16072) added to file
+[19:38:12][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 30000 ms
+[19:38:12][ProcessManager][INFO] PID (16072) removed from file
+[19:38:12][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[19:38:12][ExternalProgramRunner][WARNING] (default) Error message from external application: Error: Unable to access jarfile build/libs/RESTAPIServer-0.0.1-SNAPSHOT.jar
+
+[19:38:42][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[19:38:42][MessageBuffer][INFO] Message buffer created for module with name: module-1
+[19:38:42][RESTTester][INFO] (module-1) Sending a DELETE request on endpoint: http://localhost:8080/users
+[19:38:42][RESTTester][WARNING] (module-1) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:42][MessageBuffer][INFO] Message buffer created for module with name: user-create
+[19:38:42][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele' starts executing now
+[19:38:42][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[19:38:42][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:42][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[19:38:42][MessageBuffer][INFO] Message buffer created for module with name: user-get-created
+[19:38:42][RESTTester][INFO] (user-get-created) Sending a GET request on endpoint: http://localhost:8080/users/
+[19:38:42][RESTTester][WARNING] (user-get-created) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:42][AssertJsonKw][WARNING] Assertion failed. Variable 'user-get-created-last-msg' not found!
+[19:38:42][TestSuiteKw][ERROR] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele' failed
+[19:38:42][MessageBuffer][INFO] Message buffer cleared
+[19:38:42][RESTTester][INFO] (user-get-created) REST tester [user-get-created] terminated
+[19:38:42][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele s neplatným emailem' starts executing now
+[19:38:42][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[19:38:42][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:42][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-create-last-msg' not found!
+[19:38:42][TestSuiteKw][ERROR] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele s neplatným emailem' failed
+[19:38:43][MessageBuffer][INFO] Message buffer cleared
+[19:38:43][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele s neplatným telefonem' starts executing now
+[19:38:43][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[19:38:43][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:43][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-create-last-msg' not found!
+[19:38:43][TestSuiteKw][ERROR] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele s neplatným telefonem' failed
+[19:38:43][MessageBuffer][INFO] Message buffer cleared
+[19:38:44][TestSuiteKw][INFO] Test case 'Test vytvoření uživatele s prázdným jménem' starts executing now
+[19:38:44][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[19:38:44][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:44][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-create-last-msg' not found!
+[19:38:44][TestSuiteKw][ERROR] Test suite 'Testování vytváření uživatelů' - Test case 'Test vytvoření uživatele s prázdným jménem' failed
+[19:38:44][MessageBuffer][INFO] Message buffer cleared
+[19:38:45][MessageBuffer][INFO] Message buffer cleared
+[19:38:45][RESTTester][INFO] (user-create) REST tester [user-create] terminated
+[19:38:45][MessageBuffer][INFO] Message buffer created for module with name: search-create
+[19:38:45][MessageBuffer][INFO] Message buffer created for module with name: user-search
+[19:38:45][RESTTester][INFO] (search-create) Sending a POST request on endpoint: http://localhost:8080/users
+[19:38:45][RESTTester][WARNING] (search-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:45][NATTContext][INFO] Data has been stored in to the variable 'var-search-alice-id'. Data value: 
+[19:38:45][RESTTester][INFO] (search-create) Sending a POST request on endpoint: http://localhost:8080/users
+[19:38:45][RESTTester][WARNING] (search-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:45][NATTContext][INFO] Data has been stored in to the variable 'var-search-bob-id'. Data value: 
+[19:38:45][TestSuiteKw][INFO] Test case 'Vyhledávání bez filtrů vrátí všechny uživatele' starts executing now
+[19:38:45][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search
+[19:38:45][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:45][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[19:38:45][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[19:38:45][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Vyhledávání bez filtrů vrátí všechny uživatele' failed
+[19:38:45][MessageBuffer][INFO] Message buffer cleared
+[19:38:45][TestSuiteKw][INFO] Test case 'Filtrování podle jména' starts executing now
+[19:38:45][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?name=alice
+[19:38:45][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:45][AssertJsonKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[19:38:45][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Filtrování podle jména' failed
+[19:38:45][MessageBuffer][INFO] Message buffer cleared
+[19:38:46][TestSuiteKw][INFO] Test case 'Filtrování podle emailu' starts executing now
+[19:38:46][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?email=BOB.SEARCH
+[19:38:46][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:46][AssertJsonKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[19:38:46][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Filtrování podle emailu' failed
+[19:38:46][MessageBuffer][INFO] Message buffer cleared
+[19:38:47][TestSuiteKw][INFO] Test case 'Filtrování podle telefonního čísla' starts executing now
+[19:38:47][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?phoneNumber=111222
+[19:38:47][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:47][AssertJsonKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[19:38:47][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Filtrování podle telefonního čísla' failed
+[19:38:47][MessageBuffer][INFO] Message buffer cleared
+[19:38:47][TestSuiteKw][INFO] Test case 'Kombinace vyhledávacích filtrů' starts executing now
+[19:38:47][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?name=SearchBob&email=bob.search@example.com&phoneNumber=%2B420700333444
+[19:38:47][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:47][AssertJsonKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[19:38:47][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Kombinace vyhledávacích filtrů' failed
+[19:38:47][MessageBuffer][INFO] Message buffer cleared
+[19:38:48][TestSuiteKw][INFO] Test case 'Vyhledávání bez výsledků' starts executing now
+[19:38:48][RESTTester][INFO] (user-search) Sending a GET request on endpoint: http://localhost:8080/users/search?name=missing-user
+[19:38:48][RESTTester][WARNING] (user-search) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:48][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-search-last-msg' not found!
+[19:38:48][TestSuiteKw][ERROR] Test suite 'Testování vyhledávání uživatelů' - Test case 'Vyhledávání bez výsledků' failed
+[19:38:48][MessageBuffer][INFO] Message buffer cleared
+[19:38:49][MessageBuffer][INFO] Message buffer cleared
+[19:38:49][RESTTester][INFO] (search-create) REST tester [search-create] terminated
+[19:38:49][RESTTester][INFO] (user-search) REST tester [user-search] terminated
+[19:38:49][MessageBuffer][INFO] Message buffer created for module with name: user-all
+[19:38:49][TestSuiteKw][INFO] Test case 'Test aktualizace uživatele' starts executing now
+[19:38:49][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[19:38:49][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:49][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: 
+[19:38:49][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[19:38:49][MessageBuffer][INFO] Message buffer created for module with name: user-edit-success
+[19:38:49][RESTTester][INFO] (user-edit-success) Sending a PUT request on endpoint: http://localhost:8080/users/
+[19:38:49][RESTTester][WARNING] (user-edit-success) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:49][MessageBuffer][INFO] Message buffer created for module with name: user-get-updated
+[19:38:49][RESTTester][INFO] (user-get-updated) Sending a GET request on endpoint: http://localhost:8080/users/
+[19:38:49][RESTTester][WARNING] (user-get-updated) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:49][AssertJsonKw][WARNING] Assertion failed. Variable 'user-get-updated-last-msg' not found!
+[19:38:49][TestSuiteKw][ERROR] Test suite 'Testování aktualizace uživatelů' - Test case 'Test aktualizace uživatele' failed
+[19:38:49][MessageBuffer][INFO] Message buffer cleared
+[19:38:49][RESTTester][INFO] (user-edit-success) REST tester [user-edit-success] terminated
+[19:38:49][RESTTester][INFO] (user-get-updated) REST tester [user-get-updated] terminated
+[19:38:50][TestSuiteKw][INFO] Test case 'Test aktualizace uživatele s neplatnými údaji 1' starts executing now
+[19:38:50][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[19:38:50][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:50][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: 
+[19:38:50][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[19:38:50][MessageBuffer][INFO] Message buffer created for module with name: user-edit-invalid-email
+[19:38:50][RESTTester][INFO] (user-edit-invalid-email) Sending a PUT request on endpoint: http://localhost:8080/users/
+[19:38:50][RESTTester][WARNING] (user-edit-invalid-email) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:50][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-edit-invalid-email-last-msg' not found!
+[19:38:50][TestSuiteKw][ERROR] Test suite 'Testování aktualizace uživatelů' - Test case 'Test aktualizace uživatele s neplatnými údaji 1' failed
+[19:38:50][MessageBuffer][INFO] Message buffer cleared
+[19:38:50][RESTTester][INFO] (user-edit-invalid-email) REST tester [user-edit-invalid-email] terminated
+[19:38:50][TestSuiteKw][INFO] Test case 'Test aktualizace uživatele s neplatnými údaji 2' starts executing now
+[19:38:50][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[19:38:50][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:50][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: 
+[19:38:50][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[19:38:50][MessageBuffer][INFO] Message buffer created for module with name: user-edit-invalid-name
+[19:38:50][RESTTester][INFO] (user-edit-invalid-name) Sending a PUT request on endpoint: http://localhost:8080/users/
+[19:38:50][RESTTester][WARNING] (user-edit-invalid-name) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:50][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-edit-invalid-name-last-msg' not found!
+[19:38:50][TestSuiteKw][ERROR] Test suite 'Testování aktualizace uživatelů' - Test case 'Test aktualizace uživatele s neplatnými údaji 2' failed
+[19:38:50][MessageBuffer][INFO] Message buffer cleared
+[19:38:50][RESTTester][INFO] (user-edit-invalid-name) REST tester [user-edit-invalid-name] terminated
+[19:38:51][MessageBuffer][INFO] Message buffer cleared
+[19:38:51][RESTTester][INFO] (user-all) REST tester [user-all] terminated
+[19:38:51][MessageBuffer][INFO] Message buffer created for module with name: user-delete-all
+[19:38:51][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[19:38:51][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:51][RESTTester][INFO] (user-create) Sending a POST request on endpoint: http://localhost:8080/users
+[19:38:51][RESTTester][WARNING] (user-create) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:51][TestSuiteKw][INFO] Test case 'Test odstranění jednoho uživatele' starts executing now
+[19:38:51][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[19:38:51][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:51][NATTContext][INFO] Data has been stored in to the variable 'var-user'. Data value: 
+[19:38:51][NATTContext][INFO] Data has been stored in to the variable 'var-id'. Data value: 
+[19:38:51][MessageBuffer][INFO] Message buffer created for module with name: user-delete-one
+[19:38:51][RESTTester][INFO] (user-delete-one) Sending a DELETE request on endpoint: http://localhost:8080/users/
+[19:38:51][RESTTester][WARNING] (user-delete-one) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:51][MessageBuffer][INFO] Message buffer created for module with name: user-get-deleted
+[19:38:51][RESTTester][INFO] (user-get-deleted) Sending a GET request on endpoint: http://localhost:8080/users/
+[19:38:51][RESTTester][WARNING] (user-get-deleted) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:51][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-get-deleted-last-msg' not found!
+[19:38:51][TestSuiteKw][ERROR] Test suite 'Testování požadavků pro odstranění' - Test case 'Test odstranění jednoho uživatele' failed
+[19:38:51][MessageBuffer][INFO] Message buffer cleared
+[19:38:51][RESTTester][INFO] (user-delete-one) REST tester [user-delete-one] terminated
+[19:38:51][RESTTester][INFO] (user-get-deleted) REST tester [user-get-deleted] terminated
+[19:38:52][TestSuiteKw][INFO] Test case 'Test odstranění všech uživatelů' starts executing now
+[19:38:52][RESTTester][INFO] (user-delete-all) Sending a DELETE request on endpoint: http://localhost:8080/users
+[19:38:52][RESTTester][WARNING] (user-delete-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:52][RESTTester][INFO] (user-all) Sending a GET request on endpoint: http://localhost:8080/users
+[19:38:52][RESTTester][WARNING] (user-all) Failed to send or process message: Connect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused
+[19:38:52][AssertEqualsKw][WARNING] Assertion failed. Variable 'user-all-last-msg' not found!
+[19:38:52][TestSuiteKw][ERROR] Test suite 'Testování požadavků pro odstranění' - Test case 'Test odstranění všech uživatelů' failed
+[19:38:52][MessageBuffer][INFO] Message buffer cleared
+[19:38:53][MessageBuffer][INFO] Message buffer cleared
+[19:38:53][RESTTester][INFO] (user-delete-all) REST tester [user-delete-all] terminated
+[19:38:53][RESTTester][INFO] (user-all) REST tester [user-all] terminated
+[19:38:53][RESTTester][INFO] (user-create) REST tester [user-create] terminated
+[19:38:53][MessageBuffer][INFO] Message buffer cleared
+[19:38:53][RESTTester][INFO] (module-1) REST tester [module-1] terminated
+[19:38:53][NATTCore][INFO] Test executing finished
+[19:38:53][NATTCore][INFO] Start generating test report
+[19:38:53][TestReportGenerator][INFO] Report saved to file
+[19:38:53][NATTCore][WARNING] Failed test cases: "Test root initialization", "Test suite 'Testování vyhledávání uživatelů' initialization", "Test suite 'Testování požadavků pro odstranění' initialization", "Test vytvoření uživatele", "Test vytvoření uživatele s neplatným emailem", "Test vytvoření uživatele s neplatným telefonem", "Test vytvoření uživatele s prázdným jménem", "Vyhledávání bez filtrů vrátí všechny uživatele", "Filtrování podle jména", "Filtrování podle emailu", "Filtrování podle telefonního čísla", "Kombinace vyhledávacích filtrů", "Vyhledávání bez výsledků", "Test aktualizace uživatele", "Test aktualizace uživatele s neplatnými údaji 1", "Test aktualizace uživatele s neplatnými údaji 2", "Test odstranění jednoho uživatele", "Test odstranění všech uživatelů"
+[19:38:53][NATTCore][INFO] Final score: 0,000000
+[19:38:53][NATTCore][ERROR] Testing done. Leaving status: FAILED
